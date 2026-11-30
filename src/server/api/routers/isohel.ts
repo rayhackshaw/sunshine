@@ -32,9 +32,11 @@ export const isohelRouter = createTRPCRouter({
     .input(
       z.object({
         newPoints: z.object({
-          sunlights: z.array(
-            z.record(cityNameSchema, z.number().int().nonnegative())
-          ),
+          sunlights: z
+            .array(
+              z.partialRecord(cityNameSchema, z.number().int().nonnegative())
+            )
+            .max(validCityNames.length),
         }),
       })
     )
@@ -49,7 +51,10 @@ export const isohelRouter = createTRPCRouter({
         for (const cityEntry of sunlights) {
           const entries = Object.entries(cityEntry);
           for (const [cityName, sunlightValue] of entries) {
-            if (validCityNames.includes(cityName)) {
+            if (
+              sunlightValue !== undefined &&
+              validCityNames.includes(cityName)
+            ) {
               updateData[cityName] = sunlightValue;
             }
           }

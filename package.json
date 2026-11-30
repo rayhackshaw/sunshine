@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1.19.4",
-    "@t3-oss/env-nextjs": "^0.3.1",
+    "@t3-oss/env-nextjs": "^0.13.11",
     "@tanstack/react-query": "^4.36.1",
     "@trpc/client": "^10.45.4",
     "@trpc/next": "^10.45.4",
@@ -27,13 +27,13 @@
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.2",
     "mapbox-gl": "^2.15.0",
-    "next": "^15.5.15",
+    "next": "^15.5.29",
     "react": "^18.3.0",
     "react-dom": "^18.3.0",
     "react-hot-toast": "^2.4.1",
     "superjson": "1.12.2",
     "wrangler": "^4.85.0",
-    "zod": "^3.22.4"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/eslint": "^8.56.2",
@@ -48,7 +48,7 @@
     "daisyui": "^4.11.1",
     "drizzle-kit": "^0.31.10",
     "eslint": "^8.56.0",
-    "eslint-config-next": "^15.5.15",
+    "eslint-config-next": "^15.5.29",
     "postcss": "^8.5.12",
     "prettier": "^2.8.8",
     "prettier-plugin-tailwindcss": "^0.2.8",
